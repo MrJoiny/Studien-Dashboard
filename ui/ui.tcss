@@ -1,0 +1,149 @@
+Screen {
+    background: #101519;
+    color: #f5f0e6;
+}
+
+#layout {
+    height: 1fr;
+}
+
+#sidebar {
+    width: 30;
+    background: #1b2422;
+    border: tall #5f8d7b;
+    padding: 1 1;
+}
+
+#brand {
+    border: round #c08a5a;
+    background: #22302d;
+    text-style: bold;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+#nav {
+    border: round #5f8d7b;
+    background: #111816;
+    height: auto;
+}
+
+#content {
+    width: 1fr;
+    padding: 1 2;
+}
+
+#kpi-row {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#hello-row {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#hello-tile {
+    width: 46;
+    border: round #c08a5a;
+    background: #18211f;
+    content-align: center middle;
+    text-align: center;
+    text-style: bold;
+    padding: 1 2;
+}
+
+.kpi {
+    width: 1fr;
+    border: round #c08a5a;
+    background: #18211f;
+    padding: 1 2;
+    margin-right: 1;
+    text-align: center;
+    content-align: center middle;
+}
+
+.kpi--ok {
+    border: round #78b59a;
+}
+
+.kpi--warn {
+    border: round #e2b35b;
+}
+
+.kpi--kritisch {
+    border: round #d97878;
+}
+
+#naechste-module-kpi {
+    margin-right: 0;
+}
+
+#progress-box {
+    width: 72;
+    border: round #5f8d7b;
+    background: #15201d;
+    padding: 0 1;
+    margin-bottom: 1;
+    height: auto;
+}
+
+#progress-row {
+    height: auto;
+}
+
+#progress-title {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+#ects-bar-wrap {
+    height: auto;
+    margin-bottom: 0;
+}
+
+#ects-bar {
+    width: 42;
+}
+
+#ects-bar > #bar {
+    & > .bar--bar {
+        color: #78b59a;
+        background: #2b3a36;
+    }
+
+    & > .bar--complete {
+        color: #78b59a;
+        background: #2b3a36;
+    }
+
+    & > .bar--indeterminate {
+        color: #e2b35b;
+        background: #2b3a36;
+    }
+}
+
+#ects-text-wrap {
+    height: auto;
+}
+
+#ects-text {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+#module-table {
+    height: 1fr;
+    border: round #5f8d7b;
+    background: #121a18;
+    margin-bottom: 1;
+}
+
+#hint {
+    color: #8fb5a7;
+}
+
+#status {
+    color: #f2c695;
+    text-style: italic;
+}

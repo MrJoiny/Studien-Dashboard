@@ -1,0 +1,409 @@
+{
+    "name": "Max Mustermann",
+    "matrikelnummer": 12345678,
+    "studiengang": {
+        "name": "Angewandte Künstliche Intelligenz",
+        "ziel_ects": 180,
+        "ziel_schnitt": 2.3,
+        "module": [
+            {
+                "name": "Artificial Intelligence",
+                "kürzel": "DLBDSEAIS01_D",
+                "ects": 5
+            },
+            {
+                "name": "Wiss. Arbeiten IT/Technik",
+                "kürzel": "DLBWIRITT01",
+                "ects": 5
+            },
+            {
+                "name": "Einführung Prog. mit Python",
+                "kürzel": "DLBDSIPWP01_D",
+                "ects": 5
+            },
+            {
+                "name": "Mathematik: Analysis",
+                "kürzel": "DLBBIMD01",
+                "ects": 5
+            },
+            {
+                "name": "Kollaboratives Arbeiten",
+                "kürzel": "DLBKA01",
+                "ects": 5
+            },
+            {
+                "name": "Statistik - Wkt. & Deskriptiv",
+                "kürzel": "DLBDSSPDS01_D",
+                "ects": 5
+            },
+            {
+                "name": "Projekt OOP/FP mit Python",
+                "kürzel": "DLBDSOOFPP01_D",
+                "ects": 5
+            },
+            {
+                "name": "Mathematik: Lineare Algebra",
+                "kürzel": "DLBBIM01",
+                "ects": 5
+            },
+            {
+                "name": "Interkult. & eth. Handlungskomp.",
+                "kürzel": "DLBIHK01",
+                "ects": 5
+            },
+            {
+                "name": "Statistik - Induktive Statistik",
+                "kürzel": "DLBDSSIS01_D",
+                "ects": 5
+            },
+            {
+                "name": "Cloud Computing",
+                "kürzel": "DLBDSCC01_D",
+                "ects": 5
+            },
+            {
+                "name": "Projekt: Cloud Programming",
+                "kürzel": "DLBSEPCP01_D",
+                "ects": 5
+            },
+            {
+                "name": "ML - Supervised Learning",
+                "kürzel": "DLBDSMLSL01_D",
+                "ects": 5
+            },
+            {
+                "name": "ML - Unsupervised & Feature Eng.",
+                "kürzel": "DLBDSMLUSL01_D",
+                "ects": 5
+            },
+            {
+                "name": "Einführung in Computer Vision",
+                "kürzel": "DLBAIICV01_D",
+                "ects": 5
+            },
+            {
+                "name": "Einführung Reinforcement Learning",
+                "kürzel": "DLBAIIRL01_D",
+                "ects": 5
+            },
+            {
+                "name": "Projekt: Computer Vision",
+                "kürzel": "DLBAIPCV01_D",
+                "ects": 5
+            },
+            {
+                "name": "Neuronale Netze & Deep Learning",
+                "kürzel": "DLBDSNNDL01_D",
+                "ects": 5
+            },
+            {
+                "name": "Einführung in NLP",
+                "kürzel": "DLBAIINLP01_D",
+                "ects": 5
+            },
+            {
+                "name": "Projekt: NLP",
+                "kürzel": "DLBAIPNLP01_D",
+                "ects": 5
+            },
+            {
+                "name": "DS Software Engineering",
+                "kürzel": "DLBDSDSSE01_D",
+                "ects": 5
+            },
+            {
+                "name": "Projekt: Modell -> Produkt",
+                "kürzel": "DLBDSMTP01_D",
+                "ects": 5
+            },
+            {
+                "name": "Datenschutz & IT-Sicherheit",
+                "kürzel": "DLBISIC01",
+                "ects": 5
+            },
+            {
+                "name": "Seminar: Ethik in Data Science",
+                "kürzel": "DLBDSSECDS01_D",
+                "ects": 5
+            },
+            {
+                "name": "User Experience",
+                "kürzel": "DLBMIUEX01",
+                "ects": 5
+            },
+            {
+                "name": "UX-Projekt",
+                "kürzel": "DLBMIUEX02",
+                "ects": 5
+            },
+            {
+                "name": "Projekt: Edge AI",
+                "kürzel": "DLBAIPEAI01_D",
+                "ects": 5
+            },
+            {
+                "name": "Einführung in die Robotik",
+                "kürzel": "DLBROIR01_D",
+                "ects": 5
+            },
+            {
+                "name": "Bachelorarbeit",
+                "kürzel": "BBAK01",
+                "ects": 9
+            },
+            {
+                "name": "Kolloquium Bachelorarbeit",
+                "kürzel": "BBAK02",
+                "ects": 1
+            },
+            {
+                "name": "Data Engineering",
+                "kürzel": "DLBDSEDE01",
+                "ects": 5
+            },
+            {
+                "name": "Project: Data Engineering",
+                "kürzel": "DLBDSEDE02",
+                "ects": 5
+            },
+            {
+                "name": "Experience Psychology",
+                "kürzel": "DLBUXEP01",
+                "ects": 5
+            },
+            {
+                "name": "Human-Computer Interaction",
+                "kürzel": "DLBUXHCI01",
+                "ects": 5
+            },
+            {
+                "name": "Process Innovation",
+                "kürzel": "DLBPPICOP01",
+                "ects": 5
+            },
+            {
+                "name": "AI Fluency",
+                "kürzel": "DLBPKIEKPT01-01_E",
+                "ects": 5
+            }
+        ]
+    },
+    "belegungen": [
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSEAIS01_D",
+            "noten": [1.0],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBWIRITT01",
+            "noten": [5.0, 2.3],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSIPWP01_D",
+            "noten": [2.7],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBBIMD01",
+            "noten": [3.0],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBKA01",
+            "noten": [4.0],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSSPDS01_D",
+            "noten": [2.0],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSOOFPP01_D",
+            "noten": [1.0],
+            "status": "BESTANDEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBBIM01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBIHK01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSSIS01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSCC01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBSEPCP01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSMLSL01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSMLUSL01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIICV01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIIRL01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIPCV01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSNNDL01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIINLP01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIPNLP01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSDSSE01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSMTP01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBISIC01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSSECDS01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBMIUEX01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBMIUEX02",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBAIPEAI01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBROIR01_D",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "BBAK01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "BBAK02",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSEDE01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBDSEDE02",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBUXEP01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBUXHCI01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBPPICOP01",
+            "noten": [],
+            "status": "OFFEN"
+        },
+        {
+            "student_matrikelnummer": 12345678,
+            "modul_kürzel": "DLBPKIEKPT01-01_E",
+            "noten": [],
+            "status": "OFFEN"
+        }
+    ]
+}
